@@ -19,3 +19,8 @@ venv/
 # System
 .DS_Store
 Thumbs.db
+
+# Django
+media/
+staticfiles/
+*.log
